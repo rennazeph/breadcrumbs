@@ -1,0 +1,120 @@
+# Prompt Engineering 101
+## Curriculum briefing — J04 reconciliation
+
+**16 December 2026 · Needs Triage · Content-first revision**  
+**Audience:** QA professionals, including people new to prompting and experienced users with their own practices.  
+**Duration:** 120 minutes; two approximately 50-minute instructional blocks, with approximately 20 minutes reserved for breaks, transitions and discussion.  
+**Format:** Instructor-led theory, guided examples, audience predictions and discussion. No mandatory independent exercise, coding experience or completed software deliverable.
+
+## 1. Purpose
+
+Introduce a practical way to communicate with generative AI, investigate its responses and direct subsequent interactions so that the work better serves the participant's intentions. The course is about prompting and the practice surrounding it, not game development, QA training, programming or comprehensive product development.
+
+The course supports both people approaching generative AI for the first time and people who already achieve good results intuitively. The framework is an optional instrument for inspection and intervention, not a mandatory prompt template, recipe or completeness checklist.
+
+A participant can learn the practice even if they never build a game, application or other creative artifact.
+
+## 2. Learning outcomes
+
+By the end of the session, participants should be able to:
+
+- Identify the task being requested, the intended outcome, consequential ambiguity, authored decisions and decisions left open.
+- Distinguish executing established decisions from discovering decisions through interaction with the work.
+- Select appropriate interventions for the generation system and its available context, tools, controls and limitations; recognize when changing the prompt is not the appropriate remedy.
+- Request intermediate work such as alternatives, consultation, evidence, or impact investigation instead of always requesting a finished result.
+- Evaluate a result against relevant criteria, distinguish an apparently successful response from verified behavior, and recognize regressions.
+- Recognize when further refinement is useful, when an output is sufficient, and when a conventional tool or reusable procedure is more appropriate.
+- Transfer useful prompting practices across domains, independently of knowledge acquired about the demonstration product.
+
+## 3. Curriculum architecture
+
+### I. The Prompt
+
+The first block follows the interaction: **Drafting → Sending → Evaluating.**
+
+It introduces prompts as inputs to generative systems, with natural-language instructions as an important but not universal form. A conceptual Black Box distinguishes the input, available context, generation mechanism, configuration, capabilities and result. A short comparison of conversational language models and diffusion workflows makes clear that the same intention may require different kinds of intervention. Do not imply that every system is conversational, remembers earlier interactions, understands commands equivalently, or exposes identical controls.
+
+Drafting examines task, intention, meaning, authorship and composition through guided examples. Context, references, evidence and capability are introduced where they become useful. These topics do not constitute a newly approved canonical framework hierarchy; the existing framework definitions and placement of Task/Meaning remain subject to reconciliation.
+
+Sending considers what the system receives and what it can actually do. Evaluating compares the output with the intention, reveals discrepancies and establishes the next intervention. The externally owned Forest/Pomodoro evidence remains a reserved coupling point, not locally authored experimental results.
+
+### II. The Director's Chair
+
+The second block moves from inspecting an individual prompt to directing a developing body of work. It demonstrates consultation, intermediate work, preservation, evaluation and experience through examples at different stages of development. These stages are illustrative, not a mandatory product lifecycle.
+
+**The Mitigation Risk** — Explore open decisions, frame intended outcomes without prematurely prescribing implementation, ask for alternatives and guidance, investigate consequences, communicate safeguards, and develop reusable ways of working. Working chapter title retained; *Risk Mitigation* or *Mitigating Risk* is a proposed editorial correction.
+
+**The Acceptable Criteria** — Establish what would constitute a satisfactory result, request useful evidence and evaluate observed behavior against expectations. Distinguish feasibility, functional behavior and justified acceptance. The Protect log investigation is retained as the primary QA specimen, pending verified fixtures and results. *The Acceptance Criteria* is a proposed editorial correction to the current title.
+
+**The Intended Experience** — Communicate the needs of the people who will use or consume the result. Retain the two-slide core: accessibility and usage; normalization filters (appropriate language, presentation, consistency and interface choices). Accessibility is a requirement where applicable, not decorative polish or something that must wait until late development. Creative preferences are also legitimate authorial decisions.
+
+Close by returning to reusable practice and the question of when to stop refining. Participants should be able to identify something transferable beyond the product in the examples.
+
+## 4. Recurring learning motifs
+
+| Motif | Instructional purpose | Boundary |
+|---|---|---|
+| Discovery versus execution | Distinguish decisions already made from decisions discovered through the work. | Neither mode is inherently superior; they can alternate within one interaction. |
+| Sculpting | Treat a generated artifact as starting material to add to, remove from, modify or preserve. | A metaphor for iterative creation, not a definition of all prompting. Generated material is not neutral, and later changes can regress. |
+| The Director's Chair | Direct the work and the process, including the appropriate degree of delegation. | Delegation does not establish accuracy, feasibility or control. |
+| Satisfaction and stopping | Consider whether the work meets its purpose, expresses the intended experience and merits further investment. | Criteria are context-dependent; no universal stopping formula or mandatory scoring scheme. |
+| Transfer | Separate product and domain knowledge from reusable practice knowledge. | Demonstrate the same practice in more than one domain. |
+
+These are narrative devices and recurring learning events, not additional framework dimensions or automatic entries in the question/acquisition registry.
+
+The course continues to be guided by **Fidelity, Agency and Continuity**. Fidelity does not require a completely predefined artifact; exploratory work can satisfy the intention by revealing useful possibilities. Agency concerns meaningful decisions and the ability to intervene or delegate. Continuity concerns retaining useful knowledge, decisions and procedures, not a guarantee of model memory.
+
+## 5. Example portfolio and diversity
+
+Maintain the longitudinal examples where continuity has instructional value. Add or substitute short contrasting specimens to demonstrate transfer; do not add a full development narrative for each domain.
+
+| Domain | Specimen | Purpose | Disposition |
+|---|---|---|---|
+| Application development | Forest/Pomodoro | Prompt inspection, discrepancy, continuity and memory evidence | Retain external ownership; evidence pending |
+| Game design | Exact paired level prompts | Authored/open decisions and omission for exploration | Retain verbatim |
+| Game design | Quiet Bridge: enemy encounter or NPC versus solitude | Discovering intention; authored special case | Retain as candidate recurring example |
+| QA / evidence | Protect, X=3 | Expected behavior, evidence and warranted evaluation | Retain; fixture/results pending |
+| Image generation | Landscape composition, change atmosphere while preserving composition | Diffusion versus LLM interventions, preservation | Proposed contrast |
+| Data / visualization | Seasonality versus a prescribed pie chart | Purpose versus prescribed implementation | Proposed replacement for part of game consultation |
+| Data / evaluation | Graph of improvement | Presupposition, truthful presentation, evaluation | Proposed short contrast |
+| Research / documentation | Archive: proposal, decision, implementation | Task, meaning, access and evidence | Proposed short contrast |
+| Operations | Move the weekly report from Friday to Monday | Dependencies and consequences | Proposed alternative to a game dependency example |
+| Audio / accessibility | Narration for different audiences | Pacing, intelligibility and normalization | Proposed Intended Experience example; audio not yet prepared |
+| Reusable operations | Monthly transaction check using a validated formula | When not to prompt; continuity | Proposed closing contrast |
+
+Other candidates from the critique: ambiguous spreadsheet duplicates, contradictory procedures, and reusable triage. Keep them as a specimen reserve, not an obligation to cover every example. Game examples involving shielding/dodging and inventory remain available but need not all appear in the core route.
+
+## 6. Audience questions to anticipate
+
+Priority discussion questions (placement proposed, exact wording available for review):
+
+- How many prompts am I away from my game? / So there is no one big prompt?
+- I get great results without doing this.
+- How do I know when to stop refining?
+- Am I learning to prompt or learning to develop a product?
+- Is prompting different from creating something?
+- How do I know whether the prompt or the system is the problem?
+- What if I do not know enough about the subject to evaluate the answer?
+
+These questions should be answered through the existing narrative where possible, rather than create seven standalone slides. No automatic promotion to authored DCQs; question drawer entries and anchors require explicit selection.
+
+## 7. Accuracy and scope guardrails
+
+- More detail is not inherently better. Deliberate omission is not the same as accidental omission; a prompt alone cannot establish which applies.
+- Iteration is another cycle; refinement is an improvement in a relevant characteristic. A new cycle can discover, fail or regress.
+- Clear instructions can improve control but do not guarantee compliance, correct interpretation, feasibility or verification.
+- Do not conflate a model with the complete product/system or equate all generation mechanisms. Diffusion controls are pipeline-dependent; conversational wrappers may offer different interfaces.
+- Use the Black Box to support diagnosis, not to imply that prompt wording is the only relevant input.
+- Distinguish context, memory, reusable procedures and platform-specific skill mechanisms. No claim of guaranteed retrieval, retention, compliance or measured weighting.
+- Separate exploratory work, product development, prompting and deterministic automation. Do not imply that AI is always necessary.
+- Show synthetic data, hypothetical outputs and simulated interactions as such. Observed results require fixtures, sources and appropriate conditions; no invented model runs or evidence.
+- Short demonstrations should be feasible with accessible tools; larger tasks can use prepared material. No premium or autonomous access assumed. No real workplace or confidential data required.
+- The xQc case study, clips and headline are removed. No slide or research segment is planned; the sculpting motif is independent of that case.
+
+## 8. Status and implementation boundary
+
+Confirmed owner direction carried forward: theory-only two-hour format; The Intended Experience title and core topics; discovery/execution as a recurring learning event; sculpting lens; diversify examples; xQc removal. The newly proposed terminology, candidate substitutions, timings and question placements require review. No framework dimension, DCQ, cue ID or production slide is committed by this brief.
+
+The revised brief supersedes the December 15 scope brief as a **proposed curriculum overlay**; preserve the original and existing J04 records as source history. Production A5/A6 visuals, external Forest coupling, evidence ownership and the one-dispatch constraint are unchanged. No organizational approval or policy compliance determination has been made.
+
+**Source basis:** December 15 Curriculum Scope Brief, J04 Authoring Reconciliation, J04 B3 Mitigation Risk draft, B1 Drafting Review, J04 Chair Recovery Checkpoint, and the December 15–16 critique discussion. The complete latest production archive was not available for inspection; this is not a verified cue-by-cue rewrite.
