@@ -1,0 +1,9 @@
+{
+  "draggable_note": true,
+  "missing_reveal_selectors": [],
+  "revisit_nonmodal": true,
+  "notes_beat_go": true,
+  "live_step_sync": true,
+  "errors": [],
+  "audience_popup_sync": "not tested: direct local navigation blocked"
+}

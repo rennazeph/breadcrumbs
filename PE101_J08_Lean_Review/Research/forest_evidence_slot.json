@@ -1,0 +1,29 @@
+{
+  "attachment_id": "FOREST-EVIDENCE-01",
+  "status": "awaiting_external_source",
+  "authoring_blocking": false,
+  "verified_experiment_claims_allowed": false,
+  "owner_reported_prompt_count": 15,
+  "placement": {
+    "after_cue": "I-FOREST",
+    "before_cue": "DC-GATE"
+  },
+  "source_account": null,
+  "source_excerpts": [],
+  "limitations": [
+    "External source unavailable on current network",
+    "Owner account anecdotal until source supplied"
+  ],
+  "fallback_bridge": "Instead of trying to resolve every decision in the first prompt, we can direct the work through successive turns.",
+  "notes": "Attachment ID is not a cue or knowledge card; no new knowledge is acquired automatically.",
+  "delivery_mode": "review_dispatch_chat_return",
+  "editorial_authority": "Tree_research_findings_and_teaching_moments_only",
+  "structure_contract": "Dispatch/MASTER_LLM_REQUEST.md and Dispatch/TREE_INVESTIGATOR_REQUEST.md (repository root relative)",
+  "deliverable": "scoped research findings and placement through chat; no returned file required",
+  "owner_local_inspection": true,
+  "returned_files_available_to_original_authoring_environment": false,
+  "interim_communication": "text_only",
+  "dispatch_gate": "review_candidate_not_production_release",
+  "manual_correction_guide_required": false,
+  "allocation_minutes_proposed": 6
+}

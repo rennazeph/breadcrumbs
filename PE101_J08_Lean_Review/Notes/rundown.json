@@ -1,0 +1,1160 @@
+{
+  "revision": "J06 · Interaction restoration · NEEDS TRIAGE",
+  "cues": [
+    {
+      "id": "PRE-00",
+      "chapter": "00 — Opening",
+      "title": "Welcome",
+      "html": "<div class=\"welcome-orbit\"><i></i><i></i><i></i><span>◇</span></div><p class=\"sub\">Prompt Engineering 101</p>",
+      "minutes": 0,
+      "notes": "Pre-show hold; no auto advance.",
+      "origin": "J022 opening",
+      "kind": "hold",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "O01-C",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Hold while attendees arrive. Start only on presenter GO.",
+          "seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "O01-C",
+      "chapter": "00 — Opening",
+      "title": "Prompt Engineering 101",
+      "html": "<div class=\"prompt\">Not just a prompt that works.</div><div class=\"accent hero\">A result closer to what you want.</div>",
+      "minutes": 2,
+      "notes": "Introduce the course intention. No mandatory template.",
+      "origin": "J022 title; J04 audience",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "O02",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Introduce the course: not just a prompt that works.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".hero",
+          "script": "Reveal the aim: a result closer to what you want.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "O02",
+      "chapter": "00 — Opening",
+      "title": "Your presenter",
+      "html": "<div class=\"prompt\">Esports operations · project management · documentation and process</div><div class=\"slot\" id=\"slot\">A game where cows defend themselves from aliens abducting them.</div><p class=\"sub\">Write a first prompt for something you want to exist.</p>",
+      "minutes": 3,
+      "notes": "Introduce yourself while the audience writes; approved name/credentials may be added. Participation is optional; no independent deliverable.",
+      "origin": "J022 credentials; later owner opening",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "O03",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Introduce yourself and invite participants to write a prompt.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".slot",
+          "script": "Let the examples rotate while they write.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Clarify that the prompt is theirs; no required artifact.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "O03",
+      "chapter": "00 — Opening",
+      "title": "Today’s route",
+      "html": "<div class=\"pair\"><div><div class=\"label\">I</div><div class=\"prompt\">Drafting</div></div><div><div class=\"label\">II</div><div class=\"prompt\">The Director’s Chair</div></div></div><p class=\"sub\">Two approximately 50-minute teaching blocks · break / questions / contingency</p>",
+      "minutes": 1,
+      "notes": "State theory-only format and invitation to participate.",
+      "origin": "J04 timing",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "O04",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Introduce Drafting.",
+          "seconds": 20
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Introduce the Chair; contrast writing with directing.",
+          "seconds": 20
+        },
+        {
+          "reveal": ".sub",
+          "script": "Explain the two blocks and break.",
+          "seconds": 20
+        }
+      ]
+    },
+    {
+      "id": "O04",
+      "chapter": "00 — Opening",
+      "title": "What we will learn",
+      "html": "<div class=\"prompt\">Inspect what we communicate. Direct what happens next.</div><p class=\"sub\">Fidelity · Agency · Continuity</p>",
+      "minutes": 2,
+      "notes": "Explain learning benchmarks as course aims, not scores.",
+      "origin": "E-001; J04",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "O-QUOTE",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "State the two abilities the course develops.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Name Fidelity, Agency and Continuity as aims.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "O-QUOTE",
+      "chapter": "00 — Opening",
+      "title": "The limits of my language mean the limits of my world.",
+      "html": "<p class=\"sub\">Ludwig Wittgenstein · Tractatus 5.6 · translation wording pending final review</p>",
+      "minutes": 1,
+      "notes": "Use as philosophical invitation, not a claim about model capability. Optional if quote not approved.",
+      "origin": "Pass E source registry S01; candidate",
+      "kind": "optional",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "SR-01A1",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the quote as an invitation; not a literal model claim.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "SR-01A1",
+      "chapter": "01 — Drafting",
+      "title": "Task",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Same subject</div><div class=\"prompt\">A weekly incident report.</div></div><div><div class=\"label\">Different requested actions</div><div class=\"prompt\">Summarize it. Draft it. Critique it.</div></div></div>",
+      "minutes": 4,
+      "notes": "Invite audience to distinguish subject from requested action. Examples authored, not model outputs.",
+      "origin": "J022 task contrast; new non-Forest specimen",
+      "kind": "core",
+      "acq": [
+        "D-TASK"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "SR-02B",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Show the subject. Ask: what action has been requested? Wait for responses.",
+          "seconds": 120
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal summarize, draft, critique. Distinguish subject from action; acquire Task.",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "SR-02B",
+      "chapter": "01 — Drafting",
+      "title": "Intention",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Vague</div><div class=\"prompt\">Make a game menu.</div></div><div><div class=\"label\">More grounded</div><div class=\"prompt\">Make a game menu that feels calm and easy to scan.</div></div></div>",
+      "minutes": 4,
+      "notes": "Different desired experiences can use the same task. Ask what the author wants; specificity is not inherently superior.",
+      "origin": "J022 intention; E-001; new specimen",
+      "kind": "core",
+      "acq": [
+        "D-INTENTION"
+      ],
+      "refs": [
+        "D-TASK"
+      ],
+      "question": null,
+      "next": "SR-03C",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Show the vague request. Ask what kind of menu they picture.",
+          "seconds": 120
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal the grounded intention. Same task, different desired experience; acquire Intention.",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "SR-03C",
+      "chapter": "01 — Drafting",
+      "title": "Meaning",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Original</div><div class=\"prompt\">Send the report when the review is complete.</div></div><div><div class=\"label\">Clarified</div><div class=\"prompt\">Send it after the reviewer explicitly approves it.</div></div></div>",
+      "minutes": 5,
+      "notes": "Contrast a review ending with approval. A phrase can support multiple interpretations; establish what matters. No send action occurs.",
+      "origin": "J022 event contrast; new specimen",
+      "kind": "core",
+      "acq": [
+        "D-MEANING"
+      ],
+      "refs": [
+        "D-INTENTION"
+      ],
+      "question": null,
+      "next": "SR-04B",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the original wording. Ask when the report would be sent.",
+          "seconds": 150
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal approval as one authored meaning, not the only possible meaning.",
+          "seconds": 150
+        }
+      ]
+    },
+    {
+      "id": "SR-04B",
+      "chapter": "01 — Drafting",
+      "title": "Authorship",
+      "html": "<div class=\"prompt\">Every in-app window must have a visible close button.</div><div class=\"pair\"><div><div class=\"label\">Author owns the rule</div><div class=\"window\">Settings <span>×</span><hr>Audio</div></div><div><div class=\"label\">System may design the realization</div><div class=\"window\">Inventory <span>×</span><hr>Items</div></div></div>",
+      "minutes": 5,
+      "notes": "Retain the useful universal rule from Forest, without continuing the app rider. Distinguish rule from implementation and delegated choice.",
+      "origin": "J022 SR-04B; E-001",
+      "kind": "core",
+      "acq": [
+        "D-AUTHORSHIP",
+        "C-RULE"
+      ],
+      "refs": [
+        "D-INTENTION"
+      ],
+      "question": null,
+      "next": "SR-05B",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the universal closing rule. Ask what remains delegated.",
+          "seconds": 100
+        },
+        {
+          "reveal": ".pair>div:first-child",
+          "script": "Show Settings as one application of the rule.",
+          "seconds": 100
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Show Inventory: the rule persists, realization may differ.",
+          "seconds": 100
+        }
+      ]
+    },
+    {
+      "id": "SR-05B",
+      "chapter": "01 — Drafting",
+      "title": "Composition",
+      "html": "<div class=\"prompt\">Add a new enemy encounter to the bridge.</div><div class=\"flow\"><span>Bridge</span><i>→</i><span>Encounter</span><i>→</i><span>Reward</span></div><p class=\"sub\">A change can have relationships with other parts of the work.</p>",
+      "minutes": 4,
+      "notes": "Composition is about relationships and scoped changes, not prompt grammar or a checklist. Actual mitigation belongs in II.",
+      "origin": "E-001 Composition; bridge proposal",
+      "kind": "core",
+      "acq": [
+        "D-COMPOSITION"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "SR-06B",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the bridge instruction. Ask what else it might touch.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".flow",
+          "script": "Reveal related elements.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".sub",
+          "script": "Introduce Composition; defer mitigation to Section II.",
+          "seconds": 80
+        }
+      ]
+    },
+    {
+      "id": "SR-06B",
+      "chapter": "01 — Drafting",
+      "title": "Context",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Without reference</div><div class=\"prompt\">Update the weekly report.</div></div><div><div class=\"label\">With accessible reference</div><div class=\"prompt\">Update the weekly report using the agreed template and this week’s data.</div></div></div><p class=\"sub\">Available ≠ authoritative ≠ current.</p>",
+      "minutes": 4,
+      "notes": "Clarify context is not unlimited access; distinguish attached data, standing decisions and workspace.",
+      "origin": "E-001 Context; J022 sending",
+      "kind": "core",
+      "acq": [
+        "D-CONTEXT"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "SR-06D",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the request without its reference. What must be known?",
+          "seconds": 80
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal the template and data reference.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".sub",
+          "script": "Distinguish available, authoritative and current context.",
+          "seconds": 80
+        }
+      ]
+    },
+    {
+      "id": "SR-06D",
+      "chapter": "01 — Drafting",
+      "title": "The Black Box",
+      "html": "<div class=\"bb\"><span>Expression</span><span>Context</span><span>Capability</span><i>→</i><b>Realization</b></div><p class=\"sub\">Inspect the interaction through observable inputs, conditions and results.</p>",
+      "minutes": 5,
+      "notes": "Four-element working model recovered from J022; not an architecture of LLM internals. Capability and context are distinct. Restrict claims to LLM interaction; diffusion only brief contrast if needed.",
+      "origin": "J022 SR-06D; owner four-element reduction",
+      "kind": "core",
+      "acq": [
+        "C-BLACKBOX"
+      ],
+      "refs": [
+        "D-CONTEXT"
+      ],
+      "question": null,
+      "next": "I-REFINE",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Introduce the observable interaction: expression, context, capability.",
+          "seconds": 100
+        },
+        {
+          "reveal": ".bb i,.bb b",
+          "script": "Reveal realization. Distinguish capability from context.",
+          "seconds": 100
+        },
+        {
+          "reveal": ".sub",
+          "script": "Clarify that the diagram is not model architecture.",
+          "seconds": 100
+        }
+      ]
+    },
+    {
+      "id": "I-REFINE",
+      "chapter": "01 — Drafting",
+      "title": "Refinement",
+      "html": "<div class=\"prompt\">Correct · Specify · Amplify · Cut · Rewrite</div><p class=\"sub\">Retain or stop when the intention is sufficiently served.</p>",
+      "minutes": 3,
+      "notes": "Show verbs as options in refinement, not steps. Personal satisfaction differs from verifying external requirements.",
+      "origin": "E-001 refinement and stopping",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-INTENTION"
+      ],
+      "question": null,
+      "next": "I-FOREST",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the refinement operations as options, not a sequence.",
+          "seconds": 90
+        },
+        {
+          "reveal": ".sub",
+          "script": "Explain the stopping decision; personal satisfaction is not external verification.",
+          "seconds": 90
+        }
+      ]
+    },
+    {
+      "id": "I-FOREST",
+      "chapter": "01 — Drafting",
+      "title": "From one instruction to successive turns",
+      "html": "<div class=\"prompt\">A Pomodoro app that plants trees for each completed cycle.</div><p class=\"sub\">What could we decide now, and what could we direct later?</p>",
+      "minutes": 6,
+      "notes": "Research insertion allowance: FOREST-EVIDENCE-01 immediately after this cue. Neutral bridge only; reported 15 prompts not verified. Researcher may replace this cue or add FE-* cues. If absent, use short neutral bridge and reserve remaining time.",
+      "origin": "J03B attachment; external evidence pending",
+      "kind": "reserve",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "DC-GATE",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the immutable Forest seed. Use only the neutral bridge unless verified research is inserted.",
+          "seconds": 180
+        },
+        {
+          "reveal": ".sub",
+          "script": "Ask what to decide now versus later. Unused research allowance becomes reserve.",
+          "seconds": 180
+        }
+      ]
+    },
+    {
+      "id": "DC-GATE",
+      "chapter": "02 — The Director’s Chair",
+      "title": "The Director’s Chair",
+      "html": "<div class=\"hero accent\">The best seat in the house.</div><div class=\"prompt\">You do not need to know everything right now. you just need to Shout Action.</div><p class=\"sub\">Taking the Director’s Chair means becoming the orchestrator.</p>",
+      "minutes": 4,
+      "notes": "Medium/long corrections may propagate downstream; no universal cost claim. A question, comparison or proposal can be useful before execution.",
+      "origin": "J04 owner wording; J03B gate",
+      "kind": "core",
+      "acq": [
+        "C-DC-INTERMEDIATE"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "DC-LVL-01",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Introduce the Director’s Chair and the best seat in the house.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".prompt",
+          "script": "Reveal Shout Action. Explain the costs of downstream corrections.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".sub",
+          "script": "Define orchestration; intermediate responses can be useful.",
+          "seconds": 80
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-01",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "The Mitigation Risk",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Specific realization</div><div class=\"prompt\">Create the next level. Use the same barrels but add a new waterfall at the end of the level and more enemies. Generate the loot to increase accordingly.</div></div><div><div class=\"label\">Open realization</div><div class=\"prompt\">The next level should be harder, reuse some assets and add a waterfall. The final chest has better loot.</div></div></div>",
+      "minutes": 3,
+      "notes": "Ask what is authored in each; hold answers until reveal. Neither automatically better.",
+      "origin": "J03B exact prompts",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-AUTHORSHIP"
+      ],
+      "question": null,
+      "next": "DC-LVL-02",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the specific realization. Ask what is already authored.",
+          "seconds": 90
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Read the open realization. Invite comparison; neither is inherently better.",
+          "seconds": 90
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-02",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "What was left open?",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Specific realization</div><div class=\"prompt\">Create the next level. Use the same barrels but add a new waterfall at the end of the level and more enemies. Generate the loot to increase accordingly.</div></div><div><div class=\"label\">Open realization</div><div class=\"prompt\">The next level should be harder, reuse some assets and add a waterfall. The final chest has better loot.</div></div></div><p class=\"sub\">Same barrels: required in the first; possible in the second.</p>",
+      "minutes": 2,
+      "notes": "Omission can be intentional, but model may default to conventions. Do not claim silence produces exploration.",
+      "origin": "J03B; latest owner research observation, transcripts pending",
+      "kind": "core",
+      "acq": [
+        "C-OFE"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "DC-LVL-03",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Keep both prompts visible. Ask what was omitted.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Reveal the caveat: silence may default to conventions, not exploration.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-03",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "Where is the waterfall?",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Specific realization</div><div class=\"prompt\">Create the next level. Use the same barrels but add a new waterfall at the end of the level and more enemies. Generate the loot to increase accordingly.</div></div><div><div class=\"label\">Open realization</div><div class=\"prompt\">The next level should be harder, reuse some assets and add a waterfall. The final chest has better loot.</div></div></div><p class=\"sub\">Both request one. Only the first specifies the end.</p>",
+      "minutes": 1,
+      "notes": "Authored requirement is not guaranteed output.",
+      "origin": "J03B",
+      "kind": "optional",
+      "acq": [],
+      "refs": [
+        "D-MEANING",
+        "C-OFE"
+      ],
+      "question": null,
+      "next": "DC-LVL-04",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Ask where the waterfall is authored in each prompt.",
+          "seconds": 30
+        },
+        {
+          "reveal": ".sub",
+          "script": "Conclude that an authored requirement is not a guaranteed output.",
+          "seconds": 30
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-04",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "Harder ≠ more enemies",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Specific realization</div><div class=\"prompt\">Create the next level. Use the same barrels but add a new waterfall at the end of the level and more enemies. Generate the loot to increase accordingly.</div></div><div><div class=\"label\">Open realization</div><div class=\"prompt\">The next level should be harder, reuse some assets and add a waterfall. The final chest has better loot.</div></div></div><p class=\"sub\">More enemies, different encounters, a boss: possible realizations.</p>",
+      "minutes": 2,
+      "notes": "Invite predictions; difficulty is an intention; enemy count is one potential means.",
+      "origin": "J03B",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-INTENTION",
+        "C-OFE"
+      ],
+      "question": null,
+      "next": "DC-LVL-05",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Ask whether more enemies is the same as higher difficulty.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Reveal the distinction between desired difficulty and one means.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-05",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "What does better loot mean?",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Specific realization</div><div class=\"prompt\">Create the next level. Use the same barrels but add a new waterfall at the end of the level and more enemies. Generate the loot to increase accordingly.</div></div><div><div class=\"label\">Open realization</div><div class=\"prompt\">The next level should be harder, reuse some assets and add a waterfall. The final chest has better loot.</div></div></div><p class=\"sub\">Neither establishes a reward curve.</p>",
+      "minutes": 2,
+      "notes": "Show different uncertainty: final chest specified only in second. Do not invent a safe factor.",
+      "origin": "J03B",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-CONTEXT"
+      ],
+      "question": null,
+      "next": "DC-LVL-06",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Ask what better loot means. Compare both prompts; wait for answers.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Neither establishes a reward curve. Do not invent a safe factor.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-06",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "Consultation",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Commit immediately</div><div class=\"prompt\">Increase the loot by 20%.</div></div><div><div class=\"label\">Return something useful first</div><div class=\"prompt\">Compare reward options against the existing progression. Flag missing information.</div></div></div><p class=\"sub\">Illustrative response paths · no actual model run</p>",
+      "minutes": 3,
+      "notes": "When a consequential decision lacks context, ask for alternatives or assumptions before committing. Consultation has value at the right moment, not every turn. Model disposition: instructions may steer asking/proposing/proceeding, not ensure compliance.",
+      "origin": "J03B loot disclosure; later consultation direction",
+      "kind": "core",
+      "acq": [
+        "C-DISPOSITION"
+      ],
+      "refs": [
+        "C-DC-INTERMEDIATE"
+      ],
+      "question": null,
+      "next": "DC-LVL-07",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the immediate commitment. Ask whether we have enough context.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal a useful intermediate response: compare options before committing.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Mark these as illustrative; consultation is valuable at the right moment.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "DC-LVL-07",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "What must not change?",
+      "html": "<div class=\"prompt\">Preserve the existing acquisition rules, gameplay loop and store transactions.</div><div class=\"flow\"><span>Level change</span><i>→</i><span>Reward</span><i>→</i><span>Store / inventory</span></div>",
+      "minutes": 3,
+      "notes": "Verbatim owner safeguard independent of prompts. Explicit instruction is not enforcement; check actual changes, permissions, isolation if relevant.",
+      "origin": "J03B owner safeguard",
+      "kind": "core",
+      "acq": [
+        "D-CLEAR-INSTRUCTIONS",
+        "C-CLEAR-SAFEGUARD"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "DC-BRIDGE",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the independent preservation instruction.",
+          "seconds": 90
+        },
+        {
+          "reveal": ".flow",
+          "script": "Trace level change through reward and store/inventory; explicit instructions are not enforcement.",
+          "seconds": 90
+        }
+      ]
+    },
+    {
+      "id": "DC-BRIDGE",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "Direct the process itself",
+      "html": "<div class=\"prompt\">Add an enemy encounter or an NPC to the bridge. The bridge should still feel lonely.</div><div class=\"pair\"><div><div class=\"label\">Enemy encounter</div><p class=\"sub\">Presence may disrupt the mood.</p></div><div><div class=\"label\">NPC</div><p class=\"sub\">A solitary encounter may reinforce it.</p></div></div><p class=\"sub\">A contradiction or tension can reveal a decision worth directing.</p>",
+      "minutes": 3,
+      "notes": "Proposed wording from owner bridge direction. Ask what must remain true, what could be explored, and whether to stage an iterative change. No universal prediction.",
+      "origin": "Latest owner bridge direction; illustrative copy",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-COMPOSITION",
+        "D-AUTHORSHIP"
+      ],
+      "question": null,
+      "next": "DC-SKILL",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the lonely bridge instruction. Ask whether an encounter conflicts with the intention.",
+          "seconds": 45
+        },
+        {
+          "reveal": ".pair>div:first-child",
+          "script": "Explore the enemy encounter.",
+          "seconds": 45
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Explore the solitary NPC alternative.",
+          "seconds": 45
+        },
+        {
+          "reveal": ".sub",
+          "script": "Conclude with staged iteration and authorial judgment.",
+          "seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "DC-SKILL",
+      "chapter": "02.1 — The Mitigation Risk",
+      "title": "Make it a Skill",
+      "html": "<div class=\"prompt\">When a consequential decision lacks sufficient context, present alternatives before implementing.</div><p class=\"sub\">A reusable instruction in accessible, authoritative context.</p>",
+      "minutes": 2,
+      "notes": "Recurring working instruction, not a claim of installed feature or weight training. Define scope; verify application. Compress if time.",
+      "origin": "J03B model disposition; E-001 continuity",
+      "kind": "optional",
+      "acq": [],
+      "refs": [
+        "C-DISPOSITION",
+        "D-CLEAR-INSTRUCTIONS"
+      ],
+      "question": null,
+      "next": "AC-01",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the reusable instruction; explain scope.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Explain that accessible context can carry it forward; compress if needed.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "AC-01",
+      "chapter": "02.2 — The Acceptable Criteria",
+      "title": "The Acceptable Criteria",
+      "html": "<div class=\"pair\"><div><div class=\"label\">Too broad</div><div class=\"prompt\">Build a complete game.</div></div><div><div class=\"label\">Feasible first realization</div><div class=\"prompt\">Build a playable prototype with one encounter and a restart.</div></div></div><p class=\"sub\">What is a result we can actually accept?</p>",
+      "minutes": 3,
+      "notes": "Feasibility and acceptance are distinct; negotiate doable scope without conflating lower scope with quality. Short example illustrative.",
+      "origin": "Latest owner AC direction; E-001 evidence",
+      "kind": "core",
+      "acq": [
+        "D-AC"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "AC-02",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Present the broad request. Ask what is feasible.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Reveal the prototype scope; feasibility and acceptance differ.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Ask what would qualify as acceptable.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "AC-02",
+      "chapter": "02.2 — The Acceptable Criteria",
+      "title": "Criteria as a work product",
+      "html": "<div class=\"prompt\">A completed encounter can be restarted without reloading the page.</div><p class=\"sub\">Conversation → confirmation · a criterion can be retained and reused.</p>",
+      "minutes": 3,
+      "notes": "Three Cs: Card, Conversation, Confirmation (user story practice, not universal AC template). Criteria can be requested, reviewed and accepted as their own work product.",
+      "origin": "Latest owner AC / Three Cs; ISTQB reference target",
+      "kind": "core",
+      "acq": [],
+      "refs": [
+        "D-AC"
+      ],
+      "question": null,
+      "next": "AC-PROTECT",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the restart criterion. Ask how it could be checked.",
+          "seconds": 90
+        },
+        {
+          "reveal": ".sub",
+          "script": "Explain Card, Conversation, Confirmation; retain criteria as a work product.",
+          "seconds": 90
+        }
+      ]
+    },
+    {
+      "id": "AC-PROTECT",
+      "chapter": "02.2 — The Acceptable Criteria",
+      "title": "Protect",
+      "html": "<div class=\"label\">Original ticket · verbatim</div><div class=\"prompt\">Actual: Same value across each section.\nExpected: After ticking Protect and writing a new value to the Variable X, the value does not change.</div>",
+      "minutes": 2,
+      "notes": "Read the ticket before showing evidence. Real product logs unavailable. Do not infer scope or storage/persistence.",
+      "origin": "Pass E Protect/00_Common_Fixture.md",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "AC-PROTECT-02",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the original ticket verbatim. Identify attempted write and unchanged value before logs.",
+          "seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "AC-PROTECT-02",
+      "chapter": "02.2 — The Acceptable Criteria",
+      "title": "What did we actually establish?",
+      "html": "<div class=\"pair\"><div><div class=\"label\">F01 · synthetic</div><div class=\"prompt\">Protect ON: X = 3\nAttempt W1: write X = 7\nRead W1: X = 3</div></div><div><div class=\"label\">F03 · synthetic</div><div class=\"prompt\">Protect ON: X = 3\nRead W1: X = 3</div></div></div><p class=\"sub\">Both end at X = 3. Only one contains the attempted different write.</p>",
+      "minutes": 4,
+      "notes": "Use exact fixture semantics. Ask for conclusion before revealing: F01 pass for this chain only; F03 insufficient. Neither proves universal correctness.",
+      "origin": "Pass E F01 and F03 fixtures; synthetic",
+      "kind": "core",
+      "acq": [
+        "D-EVIDENCE"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "AC-LOGIC",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read F01. Ask for a conclusion.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".pair>div:nth-child(2)",
+          "script": "Read F03. Ask whether the same final value warrants the same conclusion.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".sub",
+          "script": "Reveal the missing attempted different write. F03 is insufficient evidence.",
+          "seconds": 80
+        }
+      ]
+    },
+    {
+      "id": "AC-LOGIC",
+      "chapter": "02.2 — The Acceptable Criteria",
+      "title": "A simple logic pass",
+      "html": "<div class=\"logic\"><table><thead><tr><th>P</th><th>Q</th><th>P → Q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td class=\"bad\">F</td></tr><tr><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td></tr></tbody></table><div><div class=\"prompt\">P: a different write was attempted while protected.\nQ: X remained unchanged.</div><p class=\"sub\">A false antecedent makes the material conditional true. It does not prove protection was exercised.</p></div></div>",
+      "minutes": 4,
+      "notes": "Distinguish false from unknown: missing attempt evidence does not prove P false. A true conditional is not empirical evidence. Accept only a correlated observed chain.",
+      "origin": "Classical propositional logic; Pass E synthetic contract; latest owner logic pass",
+      "kind": "core",
+      "acq": [
+        "C-LOGIC"
+      ],
+      "refs": [
+        "D-EVIDENCE",
+        "D-AC"
+      ],
+      "question": null,
+      "next": "IE-01",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read P and Q and the first two truth-table rows.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".logic tbody tr:nth-child(n+3)",
+          "script": "Reveal both false-premise rows; material implication can be true regardless of Q.",
+          "seconds": 80
+        },
+        {
+          "reveal": ".logic .sub",
+          "script": "Connect to evidence: missing P is unknown, not necessarily false.",
+          "seconds": 80
+        }
+      ]
+    },
+    {
+      "id": "IE-01",
+      "chapter": "02.3 — The Intended Experience",
+      "title": "Accessibility and Usage",
+      "html": "<div class=\"prompt\">Make the interface usable with a keyboard. Provide visible focus and meaningful control labels.</div><p class=\"sub\">Existing accessibility guidelines can inform our instructions.</p>",
+      "minutes": 2,
+      "notes": "Light mention only. Use specific guidelines e.g. WCAG, do not claim compliance from prompting. No need for a broad accessibility lecture.",
+      "origin": "Latest owner direction; WCAG 2.2 reference target",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": "IE-02",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the concrete accessibility instruction.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Mention existing guidelines briefly; prompting does not establish compliance.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "IE-02",
+      "chapter": "02.3 — The Intended Experience",
+      "title": "Normalization Filters",
+      "html": "<div class=\"label\">Same source · illustrative</div><div class=\"prompt\">120 tests · 8 failed · 3 authentication failures</div><div class=\"roles\"><div><b>Coworker</b><p>8 failed; 3 involve authentication.</p></div><div><b>Manager</b><p>112 passed; 8 failed. Severity not yet established.</p></div><div><b>Analyst</b><p>37.5% of failures involve authentication.</p></div><div><b>Developer</b><p>Inspect the three authentication failure logs.</p></div></div>",
+      "minutes": 3,
+      "notes": "Audience changes the emphasis, detail, terminology and format, not the facts. Developer action is a suggestion, not a finding. Mention dark modes, consistency, UI design briefly.",
+      "origin": "Latest owner direction; new illustrative data",
+      "kind": "core",
+      "acq": [
+        "C-NORMALIZE"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "SR-10",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Read the same source facts.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".roles>div:nth-child(1),.roles>div:nth-child(2)",
+          "script": "Compare coworker and manager emphasis.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".roles>div:nth-child(3),.roles>div:nth-child(4)",
+          "script": "Compare analyst and developer; facts unchanged.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "SR-10",
+      "chapter": "03 — Recap",
+      "title": "What is worth carrying forward?",
+      "html": "<div class=\"prompt\">Retain decisions, evidence and useful instructions.</div><p class=\"sub\">Fidelity · Agency · Continuity</p>",
+      "minutes": 2,
+      "notes": "Retain what serves future work; no obligation to formalize everything.",
+      "origin": "E-001; J022 retention",
+      "kind": "core",
+      "acq": [
+        "D-CONTINUITY"
+      ],
+      "refs": [],
+      "question": null,
+      "next": "SR-11A",
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Ask what is worth retaining.",
+          "seconds": 60
+        },
+        {
+          "reveal": ".sub",
+          "script": "Reconnect to Fidelity, Agency, Continuity.",
+          "seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "SR-11A",
+      "chapter": "03 — Recap",
+      "title": "What have we acquired?",
+      "html": "<div id=\"recap\" class=\"recap\"></div>",
+      "minutes": 2,
+      "notes": "Recap acquired knowledge, origins and references independent of click history. No mastery score.",
+      "origin": "A6 checkpoint; J022 recap",
+      "kind": "core",
+      "acq": [],
+      "refs": [],
+      "question": null,
+      "next": null,
+      "beats": [
+        {
+          "reveal": "",
+          "script": "Review acquired knowledge and open individual notes as needed. Close without repeating the entire course.",
+          "seconds": 120
+        }
+      ]
+    }
+  ],
+  "knowledge": {
+    "D-TASK": {
+      "id": "D-TASK",
+      "type": "D",
+      "title": "Task",
+      "text": "What action am I requesting? The subject alone does not establish it.",
+      "status": "working editorial wording",
+      "anchor": "SR-01A1"
+    },
+    "D-INTENTION": {
+      "id": "D-INTENTION",
+      "type": "D",
+      "title": "Intention",
+      "text": "What do I want? Preferences can be formed, open or evolving.",
+      "status": "working editorial wording",
+      "anchor": "SR-02B"
+    },
+    "D-MEANING": {
+      "id": "D-MEANING",
+      "type": "D",
+      "title": "Meaning",
+      "text": "What does this expression establish in practice?",
+      "status": "working editorial wording",
+      "anchor": "SR-03C"
+    },
+    "D-AUTHORSHIP": {
+      "id": "D-AUTHORSHIP",
+      "type": "D",
+      "title": "Authorship",
+      "text": "Which decisions matter and who may decide?",
+      "status": "working editorial wording",
+      "anchor": "SR-04B"
+    },
+    "C-RULE": {
+      "id": "C-RULE",
+      "type": "C",
+      "title": "Rule and realization",
+      "text": "We can author a rule without authoring every realization.",
+      "status": "working editorial wording",
+      "anchor": "SR-04B"
+    },
+    "D-COMPOSITION": {
+      "id": "D-COMPOSITION",
+      "type": "D",
+      "title": "Composition",
+      "text": "What changes and what remains? Consider relationships and inherited constraints.",
+      "status": "working editorial wording",
+      "anchor": "SR-05B"
+    },
+    "D-CONTEXT": {
+      "id": "D-CONTEXT",
+      "type": "D",
+      "title": "Context",
+      "text": "What is already established, relevant, accessible and authoritative?",
+      "status": "working editorial wording",
+      "anchor": "SR-06B"
+    },
+    "C-BLACKBOX": {
+      "id": "C-BLACKBOX",
+      "type": "C",
+      "title": "Black Box",
+      "text": "An observable interaction model, not a claim about internal understanding.",
+      "status": "working editorial wording",
+      "anchor": "SR-06D"
+    },
+    "C-DC-INTERMEDIATE": {
+      "id": "C-DC-INTERMEDIATE",
+      "type": "C",
+      "title": "Intermediate responses",
+      "text": "A question, comparison or proposal can be a useful result in itself.",
+      "status": "working editorial wording",
+      "anchor": "DC-GATE"
+    },
+    "C-OFE": {
+      "id": "C-OFE",
+      "type": "C",
+      "title": "Omission for Exploration",
+      "text": "An omission can be intentional; silence alone does not request exploration. Defaults may fill the gap.",
+      "status": "working editorial wording",
+      "anchor": "DC-LVL-02"
+    },
+    "C-DISPOSITION": {
+      "id": "C-DISPOSITION",
+      "type": "C",
+      "title": "Model disposition",
+      "text": "Recurring instructions can steer how uncertainty is handled; not a guarantee or weight training.",
+      "status": "working editorial wording",
+      "anchor": "DC-LVL-06"
+    },
+    "D-CLEAR-INSTRUCTIONS": {
+      "id": "D-CLEAR-INSTRUCTIONS",
+      "type": "D",
+      "title": "Clear indicative instructions",
+      "text": "Explicitly establish what should happen, remain unchanged, or conditions for proceeding.",
+      "status": "working editorial wording",
+      "anchor": "DC-LVL-07"
+    },
+    "C-CLEAR-SAFEGUARD": {
+      "id": "C-CLEAR-SAFEGUARD",
+      "type": "C",
+      "title": "Instructions as safeguards",
+      "text": "Instructions help establish boundaries; they are not enforcement.",
+      "status": "working editorial wording",
+      "anchor": "DC-LVL-07"
+    },
+    "D-AC": {
+      "id": "D-AC",
+      "type": "D",
+      "title": "Acceptable Criteria",
+      "text": "What would constitute an acceptable result? Establish conditions proportionate to the work.",
+      "status": "working editorial wording",
+      "anchor": "AC-01"
+    },
+    "D-EVIDENCE": {
+      "id": "D-EVIDENCE",
+      "type": "D",
+      "title": "Evidence",
+      "text": "What information warrants acceptance? Check relevant observable conditions.",
+      "status": "working editorial wording",
+      "anchor": "AC-PROTECT-02"
+    },
+    "C-LOGIC": {
+      "id": "C-LOGIC",
+      "type": "C",
+      "title": "Material implication",
+      "text": "P → Q is false only if P is true and Q false. Truth of a conditional is not proof of its antecedent.",
+      "status": "working editorial wording",
+      "anchor": "AC-LOGIC"
+    },
+    "C-NORMALIZE": {
+      "id": "C-NORMALIZE",
+      "type": "C",
+      "title": "Normalization Filters",
+      "text": "Adapt the delivery to its intended recipient without altering the underlying facts.",
+      "status": "working editorial wording",
+      "anchor": "IE-02"
+    },
+    "D-CONTINUITY": {
+      "id": "D-CONTINUITY",
+      "type": "D",
+      "title": "Continuity",
+      "text": "What is worth carrying forward?",
+      "status": "working editorial wording",
+      "anchor": "SR-10"
+    }
+  },
+  "attachment": {
+    "id": "FOREST-EVIDENCE-01",
+    "after": "I-FOREST",
+    "before": "DC-GATE",
+    "status": "awaiting external evidence",
+    "is_cue": false
+  },
+  "timing_status": "Proposed, unrehearsed; 120-minute booking, approximately two 50-minute blocks; residual unallocated."
+}
